@@ -1,0 +1,28 @@
+{
+  "name": "lingbot-mcp",
+  "version": "1.0.0",
+  "description": "A small MCP server for discovering Lingbot creation tools and model availability.",
+  "type": "module",
+  "bin": {
+    "lingbot-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lingbot",
+    "ai-image",
+    "ai-video"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
