@@ -19,7 +19,7 @@ Model availability is reported explicitly. Planned models are returned as `comin
 Requirements: Node.js 20 or newer.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/lingbot-mcp.git
+git clone https://github.com/annwo2025-a11y/lingbot-mcp.git
 cd lingbot-mcp
 npm install
 npm start
